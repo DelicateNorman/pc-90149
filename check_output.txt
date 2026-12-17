@@ -1,0 +1,16 @@
+No checking program for this problem (expert). Auxiliary checks only.
+
+$ python3 -B verify.py
+21 signed amplitudes x 64 errors, 16 symbols: joint TV 72/15625 0.004608
+observed information 119638508544/47610345000625 versus latent 1/361
+rejected corrupted likelihood with unchanged marginals
+alternating bounds + squared rational tests: 61.97225570774852049 < kappa* < 61.97225570774852050
+carrier, separation and geometric tail inequalities: passed
+stress at T = 100000 templates 18 regular 9 comparisons 144
+min separation 0.64378651, min carrier 0.54107641, max regular energy discrepancy 6.66e-14
+f=4 nu: residual energy minus E at phases 0, pi/2: 1.1017677e-05, -1.1017677e-05
+
+$ python3 -B quadrature.py
+J0 0.7651976865579665514497175261026632209092742897553252419
+E 0.2072362502431679878096128674042523673580381016126829717
+kappa* 61.97225570774852049033767262056275328976102793404948716
